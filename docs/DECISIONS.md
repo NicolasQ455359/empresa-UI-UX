@@ -1,7 +1,8 @@
 # Decisiones
 
-## Aprobadas por la solicitud de Fase 00
-- GitHub será la fuente única de verdad compartida, mediante repositorio privado normal para ambos colaboradores.
+## Aprobadas (Fase 00 y 00.1B)
+- GitHub es la fuente única de verdad compartida para ambos colaboradores.
+- Nicolás autoriza mantener `NicolasQ455359/empresa-UI-UX` público temporalmente (Fase 00.1B), levantando solo el bloqueo de push por visibilidad pública y conservando todas las demás restricciones de seguridad (sin secretos, datos privados ni información comercial confidencial).
 - Memoria en Markdown; AGENTS como fuente principal y adaptadores mínimos por proveedor.
 - Bootstrap exclusivamente documental, sin elegir stack ni identidad definitiva.
 
@@ -13,4 +14,4 @@ Antes de implementarlas, comprobar soporte de Agent Skills en las versiones usad
 ## Pendientes
 - Nombre, posicionamiento, oferta inicial y roles permanentes de los socios.
 - Stack y estrategia de pruebas cuando exista un alcance de producto aprobado.
-- Confirmar privacidad del repositorio y acceso de ambos; no se modificaron permisos en esta fase.
+- Pasar el repositorio a privado más adelante y confirmar el acceso de José como colaborador.
